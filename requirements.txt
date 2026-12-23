@@ -1,0 +1,4 @@
+# Host-side BLE client for the QNAP btgatt provisioning server (macOS/CoreBluetooth).
+# Create a venv and install:  python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+bleak>=0.22
+cryptography>=42
